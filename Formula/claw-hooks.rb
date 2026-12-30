@@ -4,22 +4,18 @@ class ClawHooks < Formula
   license "MIT"
 
   on_macos do
-    if Hardware::CPU.arm?
-      url "https://github.com/owayo/claw-hooks/releases/download/v26.11.100/claw-hooks-aarch64-apple-darwin.tar.gz"
-      sha256 "2ca40366a6c1bec5bd191db62ec8325295869bfdf1f762d26c31496dcac84103"
-    else
-      url "https://github.com/owayo/claw-hooks/releases/download/v26.11.100/claw-hooks-x86_64-apple-darwin.tar.gz"
-      sha256 "8d0400e128604db533a39f77965b103829e984a81dc362478dd551cc66c1e4d8"
-    end
+    url "https://github.com/owayo/claw-hooks/releases/download/v26.12.100/claw-hooks-26.12.100-aarch64-apple-darwin.tar.gz"
+    sha256 "3ef85a0427fad82801e694b8af02abe0d9f8438b1ff91948d75d87c7957f1be6"
+    depends_on arch: :arm64
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/owayo/claw-hooks/releases/download/v26.11.100/claw-hooks-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "af15f6d821f8a9edcb2c4a8761cb4a6d31dda0ecd74b8c23c29d1debb77f38a8"
+      url "https://github.com/owayo/claw-hooks/releases/download/v26.12.100/claw-hooks-26.12.100-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d34c18eb4253cc899377acf4e2ebb31f161012ad3225c7914b4f7402f6c61698"
     else
-      url "https://github.com/owayo/claw-hooks/releases/download/v26.11.100/claw-hooks-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "1c45e8a7136522fb766a4112c025e0b31de56abe07eec138a02ab29611e091d3"
+      url "https://github.com/owayo/claw-hooks/releases/download/v26.12.100/claw-hooks-26.12.100-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9d0ed32ba3788674d15cfc01e33e7ef9224cd656a22b61c6d9015dfb6a76190f"
     end
   end
 
